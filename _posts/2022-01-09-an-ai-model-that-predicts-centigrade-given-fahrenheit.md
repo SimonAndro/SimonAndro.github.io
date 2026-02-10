@@ -26,7 +26,7 @@ tags: [AI model, model training, keras, machine learning, deep learning, tempara
 
   Given some data values generated using the above formular, we want to train a simple AI model to learn the formular and be able to predict temperature in Centigrade given unseen values of temperature in Fahrenheit.
 
-### Implementation in Python and Kera
+### Implementation in Python and Keras
 We shall begin by importing the necessary python modules
 
 {% highlight python linenos %}
