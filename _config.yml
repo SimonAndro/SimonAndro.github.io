@@ -6,7 +6,7 @@
 # --- Required options --- #
 
 # Name of website
-title: Hello Simon!
+title: Nakibinge Simon
 
 # Your name to show in the footer
 author: Nakibinge Simon
@@ -14,17 +14,15 @@ author: Nakibinge Simon
 # --- List of links in the navigation bar --- #
 
 navbar-links:
-  About Me: "aboutme"
-  Resources:
-    - Github: "https://github.com/SimonAndro"
-    # - Learn markdown: "https://www.markdowntutorial.com/"
-  Author's home: "https://simonandro.github.io/"
+  Writing: "/"
+  About: "aboutme"
+  GitHub: "https://github.com/SimonAndro"
 
 # --- Logo --- #
 
 # Image to show in the navigation bar - works best with a square image
 # Remove this parameter if you don't want an image in the navbar
-avatar: "/assets/img/avatar-icon-3.png"
+avatar: "/assets/img/simon-avatar.jpg"
 
 # By default, the image is cut into a circle. You can disable this behaviour by setting 'round-avatar: false'
 round-avatar: true
@@ -66,7 +64,7 @@ social-network-links:
 
 # If you want your website to generate an RSS feed, provide a description
 # The URL for the feed will be https://<your_website>/feed.xml
-rss-description: This website is a virtual proof that I'm awesome
+rss-description: Essays by Nakibinge Simon on AI, technology and opportunity
 
 # --- General options --- #
 
@@ -79,7 +77,7 @@ share-links-active:
 
 # How to display the link to your website in the footer
 # Remove this if you don't want a link in the footer
-url-pretty: "Hello Simon!"
+url-pretty: "simonandro.github.io"
 
 # Excerpt word length - Truncate the excerpt of each post on the feed page to the specified number of words
 excerpt_length: 50
@@ -123,6 +121,8 @@ footer-hover-col: "#0085A1"
 #mobile-theme-col: "#0085A1"
 
 # For any extra visual customization, you can include additional CSS files in every page on your site. List any custom CSS files here
+site-css:
+  - "/assets/css/site.css"
 #site-css:
 #  - "/assets/css/custom-styles.css"
 
@@ -254,3 +254,6 @@ plugins:
 # Beautiful Jekyll / Dean Attali
 # 2fc73a3a967e97599c9763d05e564189
 
+
+# Hide the "Powered by Beautiful Jekyll" footer line
+remove-ads: true
