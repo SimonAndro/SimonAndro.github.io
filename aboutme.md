@@ -1,14 +1,25 @@
 ---
 layout: page
-title: About Me
-subtitle: Adventures in Tech: Unveiling Tomorrow's Possibilities.
+title: About
+subtitle: Technologist and AI engineer. I build machine-learning systems and the products around them.
 ---
 
-Welcome to my corner of the tech universe! If you're searching for a refreshing blend of intellect, curiosity, and a sprinkle of charm, you've come to the right place. I'm Nakibinge Simon, and here's why you'll want to connect with me:
+<img class="about-portrait" src="/assets/img/simon-portrait.jpg" alt="Portrait of Nakibinge Simon" width="480" height="600">
 
-As a tech enthusiast, I thrive on the pulse of innovation. Whether I'm immersing myself in the latest coding techniques or devouring the newest tech trends, I'm always seeking to expand my knowledge and push the boundaries of what's possible.
+I'm Nakibinge Simon, a Ugandan technologist working in artificial intelligence. I trained in engineering at the University of Electronic Science and Technology of China (UESTC) in Chengdu, and I've spent the years since building AI systems and shipping the software that puts them in people's hands.
 
-When I'm not dissecting lines of code or diving into the depths of tech forums, you'll find me lost in the pages of books that explore the vast realms of technology and beyond. From AI to blockchain, I devour it all with an insatiable appetite for learning.
+### What I work on
 
-But enough about my passions—let's talk about yours. Whether you're a fellow tech aficionado, an aspiring coder, or simply someone with a curious mind, I'd love to hear from you. Drop me a line at [slemonla13@gmail.com](mailto:slemonla13@gmail.com), and let's embark on a journey through the ever-evolving world of technology together. Who knows what groundbreaking discoveries and insights we'll uncover along the way? Join me, and let's make waves in the tech sphere together.
+**Machine learning and deep learning.** I've built a transformer from scratch, a heartbeat classifier for ECG signals trained on the MIT-BIH arrhythmia database, and reinforcement-learning agents that develop trading strategies for futures contracts, including a custom Gym environment to train them in. Under the Tsinghua University certificate program, I worked on a virtual financial assistant.
 
+**Applied AI with large language models.** I've worked with GPT-3 and Google's Gemini and Gemma models since their early releases, using them to generate text and to build assistants.
+
+**Products.** I build full mobile and web applications, mostly in Flutter with PHP and Node.js backends. They include apps for healthcare records, billing, and preserving Buganda clan heritage and the Luganda language.
+
+### Why I write
+
+AI is the defining opportunity of our time, and it's more open than any opportunity before it. The same models that power the world's largest companies are available to a solo developer in Africa. I write about where that opportunity lies, how the technology actually works, and what it takes to build with it.
+
+### Get in touch
+
+I'm open to collaborations, consulting and speaking about AI. Email me at [slemonla13@gmail.com](mailto:slemonla13@gmail.com), or find my code on [GitHub](https://github.com/SimonAndro).

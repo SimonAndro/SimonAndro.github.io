@@ -312,3 +312,40 @@ footer .copyright { font-family: var(--sans); font-size: 0.875rem; color: var(--
 @media (prefers-reduced-motion: reduce) {
   .navbar-custom { transition: none; }
 }
+
+/* ---------- About page ---------- */
+
+.about-portrait {
+  float: right;
+  width: 11rem;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 6px;
+  margin: 0.3rem 0 1rem 2rem;
+}
+@media (max-width: 600px) {
+  .about-portrait { float: none; display: block; width: 9rem; margin: 0 0 1.5rem; }
+}
+
+/* ---------- Fixes after preview ---------- */
+
+.posts-list .post-preview a,
+.posts-list .post-preview .post-title,
+.posts-list .post-preview .post-subtitle { font-family: var(--serif); }
+.posts-list .post-preview .post-meta { font-style: normal; }
+.posts-list .post-preview .post-subtitle { font-weight: 400; }
+
+.pagination .page-item .page-link { text-decoration: none; }
+
+footer .footer-links .list-inline-item { margin: 0 0.35rem; }
+footer .footer-links .fa-stack { width: 1.6em; height: 1.6em; line-height: 1.6em; font-size: 1.15rem; }
+footer .footer-links .fa-stack .fa-circle { display: none; }
+footer .footer-links .fa-stack .fa-inverse { color: var(--slate); font-size: 1em; line-height: 1.6em; }
+footer .footer-links a:hover .fa-inverse,
+footer .footer-links a:focus .fa-inverse { color: var(--link); }
+footer .copyright a { color: var(--slate); }
+
+@media (max-width: 600px) {
+  .posts-list .post-preview .post-title { font-size: 1.4rem; }
+}
